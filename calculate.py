@@ -1,4 +1,5 @@
 import math
+import numpy as np
 
 def calculate(a, b, type='sum'):
     match type:
@@ -12,3 +13,6 @@ def calculate(a, b, type='sum'):
             return a/b
         case '_':
             return None
+        
+def cal_pow(a, b):
+    return np.pow(a, b)
